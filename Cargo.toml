@@ -9,7 +9,7 @@ repository = "https://github.com/dkautomation23/imgdupe"
 [dependencies]
 image = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp", "gif", "bmp", "tiff"] }
 rayon = "1"
-walkdir = "2"
+walkdir = "3"
 clap = { version = "4", features = ["derive"] }
 
 [profile.release]
